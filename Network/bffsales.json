@@ -1,0 +1,123 @@
+{
+    "content": {
+        "items": [
+            {
+                "component": "title",
+                "text": "Tela de Vendas",
+                "backgroundColor": "green",
+                "fontColor": "blue"
+            },
+            {
+                "component": "filterShortcuts",
+                "code": "period",
+                "isMultiSelect": false,
+                "items": [
+                    {
+                        "component": "chip",
+                        "code": "today",
+                        "description": "Hoje",
+                        "isDefault": true
+                    },
+                    {
+                        "component": "chip",
+                        "code": "sevenDays",
+                        "description": "07 dias",
+                        "isDefault": false
+                    },
+                    {
+                        "component": "chip",
+                        "code": "otherFilters",
+                        "description": "Mais filtros",
+                        "isDefault": false
+                    }
+                ]
+            },
+            {
+                "component": "Button",
+                "label": "Salvar",
+                "isHidden": false,
+                "backgroundColor": "blue"
+            },
+            {
+                "component": "Button",
+                "label": "Resetar",
+                "isHidden": false,
+                "backgroundColor": "green"
+            },
+            {
+                "component": "ToggleGroup",
+                "type": "group",
+                "groupLabel": "Preferências",
+                "items": [
+                    {
+                        "component": "Toggle",
+                        "label": "Aceitar termos",
+                        "isSelected": false,
+                        "isHidden": false
+                    },
+                    {
+                        "component": "Toggle",
+                        "label": "Receber novidades",
+                        "isSelected": true,
+                        "isHidden": false
+                    },
+                    {
+                        "component": "nestedGroup",
+                        "groupLabel": "Notificações",
+                        "items": [
+                            {
+                                "component": "Toggle",
+                                "value": "SMS",
+                                "isSelected": false
+                            },
+                            {
+                                "component": "Toggle",
+                                "value": "E-mail",
+                                "isSelected": true,
+                                "notificationType": "marketing"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "component": "Dropdown",
+                "type": "select",
+                "value": "Opção 1",
+                "isSelected": true,
+                "isSearchable": true,
+                "items": [
+                    {
+                        "component": "DropdownItem",
+                        "value": "Opção 1",
+                        "isSelected": true
+                    },
+                    {
+                        "component": "DropdownItem",
+                        "value": "Opção 2",
+                        "isSelected": false,
+                        "icon": "star"
+                    },
+                    {
+                        "component": "DropdownGroup",
+                        "type": "group",
+                        "groupLabel": "Mais opções",
+                        "items": [
+                            {
+                                "component": "DropdownItem",
+                                "value": "Opção 3",
+                                "isSelected": false
+                            },
+                            {
+                                "component": "DropdownItem",
+                                "value": "Opção 4",
+                                "isSelected": false,
+                                "disabled": true
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
